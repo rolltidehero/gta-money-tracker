@@ -6,14 +6,14 @@
 
   var DATA = {
     "meta": {
-      "asOf": "December 26, 2026",
+      "asOf": "December 27, 2026",
       "build": "1.002.001",
       "platformsLive": "PS5, Xbox Series X|S",
       "buildNote": "Shipped before launch",
       "platformsNote": "No PC version, no online mode",
       "patchNote": "No patch notes published",
       "repo": "rolltidehero/gta-money-tracker",
-      "asOfAt": "2026-12-26T06:58:50.877Z"
+      "asOfAt": "2026-12-27T07:57:17.755Z"
     },
     "sources": {
       "beebomMoney": {
