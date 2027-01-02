@@ -1,13 +1,13 @@
 {
   "meta": {
-    "asOf": "January 1, 2027",
+    "asOf": "January 2, 2027",
     "build": "1.002.001",
     "platformsLive": "PS5, Xbox Series X|S",
     "buildNote": "Shipped before launch",
     "platformsNote": "No PC version, no online mode",
     "patchNote": "No patch notes published",
     "repo": "rolltidehero/gta-money-tracker",
-    "asOfAt": "2027-01-01T11:31:47.339Z"
+    "asOfAt": "2027-01-02T07:07:24.790Z"
   },
   "defaults": {
     "ps5": "Unspecified",
